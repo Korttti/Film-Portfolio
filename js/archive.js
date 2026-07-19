@@ -55,38 +55,23 @@ if (menuBtn && mobileMenu && overlay) {
 const tabs = document.querySelectorAll(".camera-tab");
 const sections = document.querySelectorAll(".camera-section");
 
-tabs.forEach((tab) => {
-
+tabs.forEach(tab => {
     tab.addEventListener("click", () => {
 
-        tabs.forEach((item) => {
-
-            item.classList.remove(
-                "text-blueink",
-                "border-blueink"
-            );
-
-            item.classList.add("text-gray-400");
-
+        // Reset all tabs
+        tabs.forEach(t => {
+            t.classList.remove("text-blueink", "border-blueink");
+            t.classList.add("text-gray-400", "border-transparent");
         });
 
-        tab.classList.remove("text-gray-400");
+        // Activate clicked tab
+        tab.classList.remove("text-gray-400", "border-transparent");
+        tab.classList.add("text-blueink", "border-blueink");
 
-        tab.classList.add(
-            "text-blueink",
-            "border-blueink"
-        );
+        // Hide all sections
+        sections.forEach(section => section.classList.add("hidden"));
 
-        sections.forEach((section) => {
-
-            section.classList.add("hidden");
-
-        });
-
-        document
-            .getElementById(tab.dataset.camera)
-            .classList.remove("hidden");
-
+        // Show selected section
+        document.getElementById(tab.dataset.camera).classList.remove("hidden");
     });
-
 });

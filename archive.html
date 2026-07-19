@@ -2,10 +2,8 @@
 <html lang="en">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 
 <!-- SEO -->
 <title>Archive | Kurt Heinrich</title>
@@ -136,57 +134,45 @@ hand:["Caveat","cursive"]
 
     </nav>
 
-    <!-- Mobile Menu -->
-    <div
-    id="mobile-menu" class="absolute top-full left-0 w-full lg:hidden bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 z-[60]">
+<!-- Mobile Menu -->
+<div
+    id="mobile-menu"
+    class="absolute top-full left-0 w-full lg:hidden bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 z-[60]">
 
-        <ul class="flex flex-col font-serif text-lg">
+    <ul class="flex flex-col font-serif text-lg">
+        <li>
+            <a href="index.html" class="block px-8 py-5 hover:bg-black/5">
+                Home
+            </a>
+        </li>
 
-    <li>
-        <a href="index.html" class="block px-8 py-5 hover:bg-black/5">
-            Home
-        </a>
-    </li>
+        <li>
+            <a href="archive.html" class="block px-8 py-5 text-Sand hover:bg-black/5">
+                Archive
+            </a>
+        </li>
 
-    <li>
-        <a href="archive.html"
-            class="text-Sand block px-8 py-5 hover:bg-black/5">
-            Archive
-        </a>
-    </li>
+        <li>
+            <a href="about.html" class="block px-8 py-5 hover:bg-black/5">
+                About
+            </a>
+        </li>
 
-    <li>
-        <a href="about.html" class="block px-8 py-5 hover:bg-black/5">
-            About
-        </a>
-    </li>
+        <li>
+            <a href="contact.html" class="block px-8 py-5 hover:bg-black/5">
+                Contact
+            </a>
+        </li>
+    </ul>
 
-    <li>
-        <a href="contact.html" class="block px-8 py-5 hover:bg-black/5">
-            Contact
-        </a>
-    </li>
-
-</ul>
-
-    </div>
+</div>
 
 </header>
 
 <div
     id="overlay"
-    class="fixed inset-0
-        bg-black/25
-        backdrop-blur-sm
-        opacity-0
-        invisible
-        transition-all duration-300
-        z-40">
+    class="fixed inset-0 bg-black/25 backdrop-blur-sm opacity-0 invisible transition-all duration-300 z-40">
 </div>
-
-
-
-
 
 
 
@@ -242,40 +228,29 @@ memory that only existed once.
 
 <!-- ================= CAMERA TABS ================= -->
 
-
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-20">
 
+    <div class="flex justify-center gap-12 font-serif text-2xl">
 
-<div class="flex justify-center gap-12 font-serif text-2xl">
+        <!-- Active by default -->
+        <button
+            class="camera-tab text-blueink border-b-2 border-blueink pb-2"
+            data-camera="kodak">
 
+            Kodak H35
 
-<button
-class="camera-tab active text-blueink border-b border-blueink pb-2"
-data-camera="kodak">
+        </button>
 
+        <!-- Inactive -->
+        <button
+            class="camera-tab text-gray-400 hover:text-blueink border-b-2 border-transparent hover:border-blueink transition-all duration-300 pb-2"
+            data-camera="canon">
 
-Kodak H35
+            Canon EOS 500
 
+        </button>
 
-</button>
-
-
-
-
-<button
-class="camera-tab text-gray-400 hover:text-blueink transition pb-2"
-data-camera="canon">
-
-
-Canon EOS 500
-
-
-</button>
-
-
-
-</div>
-
+    </div>
 
 </section>
 
