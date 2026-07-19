@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Kurt Heinrich</title>
+    <meta name="description" content="Learn more about Kurt Heinrich and his journey in film photography.">
+
+<!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+
+        tailwind.config = {
+            theme:{
+            extend:{
+            colors:{
+                
+            paper:"#F8F6F0",
+            ink:"#252525",
+            blueink:"#3248D3",
+            Sand: "#AA9A67",
+            kodakRed:"#D62828"
+        },
+        fontFamily:{
+            serif:["Cormorant Garamond","serif"],
+            hand:["Caveat","cursive"]
+            }
+        }
+    }
+
+}
+    </script>
+
+</head>
+
+
+
+
+<body class="bg-paper text-ink">
+
+
+
+
+<!-- ================= HEADER ================= -->
+<header class="relative w-full border-b border-gray-200 bg-paper sticky top-0 z-50">
+
+        <nav class="max-w-7xl mx-auto flex justify-between items-center py-8 px-6 sm:px-8">
+
+            <!-- Logo -->
+            <a href="index.html" class="font-serif text-3xl tracking-widest hover:text-Sand transition"> KH </a>
+
+            <!-- Desktop Navigation -->
+            <ul class="hidden lg:flex gap-12 font-serif text-lg">
+                <li>
+                    <a href="index.html" class="hover:text-Sand transition">Home</a>
+                </li>
+
+                <li>
+                    <a href="archive.html" class="hover:text-Sand transition">Archive</a>
+                </li>
+
+                <li>
+                    <a href="about.html" class="hover:text-Sand transition">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="text-Sand transition">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Hamburger -->
+            <button id="menu-btn" class="lg:hidden relative w-8 h-8 flex flex-col justify-center items-center">
+                <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
+                <span class="line w-7 h-0.5 bg-black my-1 transition-all duration-300"></span>
+                <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
+            </button>
+
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="absolute top-full left-0 w-full bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 lg:hidden z-50">
+
+            <ul class="flex flex-col font-serif text-lg">
+                <li>
+                    <a href="index.html" class="text-Sand block px-8 py-5 hover:bg-black/5"> Home </a>
+                </li>
+
+                <li>
+                    <a href="archive.html" class="block px-8 py-5 hover:bg-black/5"> Archive </a>
+                </li>
+
+                <li>
+                    <a href="about.html" class="block px-8 py-5 hover:bg-black/5"> About </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="block px-8 py-5 hover:bg-black/5"> Contact </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+<div id="overlay" class="fixed inset-0 bg-black/30 backdrop-blur-sm opacity-0 invisible transition-all duration-300 z-40"></div>
+
+
+
+
+
+<!-- ================= HERO ================= -->
+
+<section
+class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-20 md:py-28">
+
+<div class="text-center max-w-3xl mx-auto">
+
+<p class="font-hand text-kodakGreen text-4xl sm:text-5xl">
+
+the story doesn't end here
+
+</p>
+
+<h1 class="font-serif text-5xl sm:text-6xl md:text-7xl font-light mt-4">
+
+Leave a Frame Behind
+
+</h1>
+
+<p class="mt-8 text-gray-600 leading-8 text-base md:text-lg">
+
+Every photograph begins with a moment.
+Sometimes, every conversation does too.
+
+If something on this website reminded you of a place,
+a memory, or even inspired you to pick up a camera,
+I'd genuinely enjoy hearing about it.
+
+Whether it's a simple hello or a shared story,
+you're always welcome here.
+
+</p>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section
+class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-20">
+
+<div class="grid lg:grid-cols-2 gap-20 items-start">
+
+<!-- ================= LEFT COLUMN ================= -->
+
+<div>
+
+<p class="font-hand text-kodakGreen text-4xl mb-4">
+
+where to find me
+
+</p>
+
+<h2 class="font-serif text-5xl font-light mb-8">
+
+Where the Journey Continues
+
+</h2>
+
+<p class="text-gray-600 leading-8 mb-10">
+
+Every photograph has a place where it began.
+If you'd like to reach out, follow along,
+or simply stay connected, you'll find me here.
+
+</p>
+
+
+
+
+<!-- ================= CONTACT DETAILS ================= -->
+
+<div class="space-y-8">
+
+    <!-- Email -->
+
+    <div class="border-b border-gray-300 pb-6">
+
+        <p class="uppercase tracking-[0.3em] text-xs text-kodakGold mb-2">
+
+            Email
+
+        </p>
+
+        <a href="mailto:your@email.com"
+           class="font-serif text-2xl hover:text-kodakRed transition">
+
+            k18.gonzales@gmail.com
+
+        </a>
+
+    </div>
+
+    <!-- Instagram -->
+
+    <div class="border-b border-gray-300 pb-6">
+
+        <p class="uppercase tracking-[0.3em] text-xs text-kodakGreen mb-2">
+
+            Instagram
+
+        </p>
+
+        <a href="https://www.instagram.com/peter.parkurt/"
+           target="_blank"
+           class="font-serif text-2xl hover:text-kodakRed transition">
+
+            @peter.parkurt
+
+        </a>
+
+    </div>
+
+    <!-- GitHub -->
+
+    <div class="border-b border-gray-300 pb-6">
+
+        <p class="uppercase tracking-[0.3em] text-xs text-kodakRed mb-2">
+
+            GitHub
+
+        </p>
+
+        <a href="https://github.com/Korttti"
+           target="_blank"
+           class="font-serif text-2xl hover:text-kodakRed transition">
+
+            github.com/Korttti
+
+        </a>
+
+    </div>
+
+    <!-- Location -->
+
+    <div>
+
+        <p class="uppercase tracking-[0.3em] text-xs text-kodakGold mb-2">
+
+            Location
+
+        </p>
+
+        <p class="font-serif text-2xl">
+
+            Philippines
+
+        </p>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- Handwritten Note -->
+
+<div class="mt-16">
+
+    <p class="font-hand text-kodakRed text-4xl">
+
+        see you beyond this archive
+
+    </p>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- ================= CONTACT FORM ================= -->
+
+<div>
+
+<p class="font-hand text-kodakGreen text-4xl mb-4">
+
+a note from you
+
+</p>
+
+<h2 class="font-serif text-5xl font-light mb-8">
+
+Tell Me Something
+
+</h2>
+
+<p class="text-gray-600 leading-8 mb-10">
+
+Whether it's feedback,
+a photography question,
+or simply something you'd like to share,
+I'll make time to read it.
+
+</p>
+
+<form
+id="contactForm"
+class="space-y-8">
+
+
+
+    <!-- ================= NAME ================= -->
+
+    <div>
+
+        <label for="name"
+               class="block uppercase tracking-[0.2em] text-xs text-gray-500 mb-3">
+
+            Full Name
+
+        </label>
+
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            class="w-full bg-transparent border-b border-gray-400 focus:border-kodakRed focus:outline-none py-3">
+
+    </div>
+
+
+
+
+
+    <!-- ================= EMAIL ================= -->
+
+    <div>
+
+        <label for="email"
+               class="block uppercase tracking-[0.2em] text-xs text-gray-500 mb-3">
+
+            Email Address
+
+        </label>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            class="w-full bg-transparent border-b border-gray-400 focus:border-kodakRed focus:outline-none py-3">
+
+    </div>
+
+
+
+
+
+    <!-- ================= SUBJECT ================= -->
+
+    <div>
+
+        <label for="subject"
+               class="block uppercase tracking-[0.2em] text-xs text-gray-500 mb-3">
+
+            Subject
+
+        </label>
+
+        <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="Photography Collaboration"
+            class="w-full bg-transparent border-b border-gray-400 focus:border-kodakRed focus:outline-none py-3">
+
+    </div>
+
+
+
+
+
+    <!-- ================= MESSAGE ================= -->
+
+    <div>
+
+        <label for="message"
+               class="block uppercase tracking-[0.2em] text-xs text-gray-500 mb-3">
+
+            Message
+
+        </label>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Write your message here..."
+            class="w-full bg-transparent border border-gray-300 p-5 resize-none focus:border-kodakRed focus:outline-none"></textarea>
+
+    </div>
+
+
+
+
+
+    <!-- ================= STATUS MESSAGE ================= -->
+
+    <p id="form-message"
+       class="hidden text-sm font-medium"></p>
+
+
+
+
+
+    <!-- ================= BUTTON ================= -->
+    <button
+        type="submit" class="border border-black px-8 py-3 uppercase tracking-[0.3em] hover:bg-Sand hover:text-white transition duration-300">
+        Send Message
+    </button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ================= CLOSING QUOTE ================= -->
+
+<section class="max-w-7xl mx-auto px-6 sm:px-8 py-24">
+
+    <div class="text-center">
+
+        <p class="font-hand text-kodakGold text-5xl mb-6">
+
+            until the next photograph
+
+        </p>
+
+        <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-light leading-tight">
+
+            Some photographs fade.
+            The memories never do.
+
+        </h2>
+
+        <p class="max-w-3xl mx-auto mt-8 text-gray-600 leading-8">
+
+            Thank you for taking the time
+            to walk through my little archive.
+
+            I hope these photographs reminded you
+            to slow down, look around,
+            and appreciate the moments
+            that often pass unnoticed.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="border-t border-gray-200 mt-20">
+
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-10">
+
+        <!-- Main Footer -->
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+            <!-- Copyright -->
+            <div class="text-center md:text-left">
+                <p class="font-serif text-sm text-gray-500">
+                    © 2026 Kurt Heinrich. All Rights Reserved.
+                </p>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex flex-wrap justify-center gap-6 sm:gap-8">
+                <a href="https://www.instagram.com/peter.parkurt/" target="_blank" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
+                    Instagram
+                </a>
+
+                <a href="https://github.com/Korttti" target="_blank" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

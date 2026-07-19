@@ -98,3 +98,145 @@ if (tabs.length > 0 && sections.length > 0) {
     });
 
 }
+
+
+// =====================================
+// CONTACT FORM VALIDATION
+// =====================================
+
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", function (e) {
+
+        e.preventDefault();
+
+        const name = document.getElementById("name");
+        const email = document.getElementById("email");
+        const subject = document.getElementById("subject");
+        const message = document.getElementById("message");
+        const formMessage = document.getElementById("form-message");
+
+        // Remove previous input borders
+        [name, email, subject, message].forEach(input => {
+            input.classList.remove("border-red-500");
+        });
+
+        // Hide previous message
+        formMessage.classList.add("hidden");
+        formMessage.classList.remove("text-red-600", "text-green-600");
+
+        // Validation
+        if (name.value.trim() === "") {
+
+            formMessage.textContent = "Please enter your name.";
+            formMessage.classList.remove("hidden");
+            formMessage.classList.add("text-red-600");
+
+            name.classList.add("border-red-500");
+            name.focus();
+
+            return;
+
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email.value.trim())) {
+
+            formMessage.textContent = "Please enter a valid email address.";
+            formMessage.classList.remove("hidden");
+            formMessage.classList.add("text-red-600");
+
+            email.classList.add("border-red-500");
+            email.focus();
+
+            return;
+
+        }
+
+        if (subject.value.trim() === "") {
+
+            formMessage.textContent = "Please enter a subject.";
+            formMessage.classList.remove("hidden");
+            formMessage.classList.add("text-red-600");
+
+            subject.classList.add("border-red-500");
+            subject.focus();
+
+            return;
+
+        }
+
+        if (message.value.trim() === "") {
+
+            formMessage.textContent = "Please enter your message.";
+            formMessage.classList.remove("hidden");
+            formMessage.classList.add("text-red-600");
+
+            message.classList.add("border-red-500");
+            message.focus();
+
+            return;
+
+        }
+
+        // Success
+        formMessage.textContent = "Thank you! Your message has been sent successfully.";
+        formMessage.classList.remove("hidden");
+        formMessage.classList.add("text-green-600");
+
+        contactForm.reset();
+
+    });
+
+}
+
+
+// =====================================
+// THANK YOU LANGUAGES
+// =====================================
+
+const thankYouText = document.getElementById("thank-you-text");
+
+if (thankYouText) {
+
+    const thankYouLanguages = [
+        "merci beaucoup!",   // French
+        "thank you!",        // English
+        "salamat!",          // Filipino
+        "ありがとう!",         // Japanese
+        "감사합니다!",         // Korean
+        "谢谢!",              // Chinese
+        "gracias!",          // Spanish
+        "grazie!",           // Italian
+        "danke!",            // German
+        "terima kasih!",     // Indonesian / Malay
+        "obrigado!",         // Portuguese
+        "dhanyavaad!",       // Hindi
+        "شكراً!",            // Arabic
+        "asante!",           // Swahili
+        "cпасибо!"           // Russian
+    ];
+
+    let index = 0;
+
+    setInterval(() => {
+
+        // Fade out
+        thankYouText.classList.add("opacity-0");
+
+        setTimeout(() => {
+
+            index = (index + 1) % thankYouLanguages.length;
+            thankYouText.textContent = thankYouLanguages[index];
+
+            // Fade back in
+            thankYouText.classList.remove("opacity-0");
+
+        }, 500);
+
+    }, 2000);
+
+}
