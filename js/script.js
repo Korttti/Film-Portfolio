@@ -58,6 +58,7 @@ if (menuBtn && mobileMenu && overlay) {
 }
 
 
+
 // =====================================
 // CAMERA TABS
 // =====================================
@@ -66,38 +67,32 @@ const tabs = document.querySelectorAll(".camera-tab");
 const sections = document.querySelectorAll(".camera-section");
 
 if (tabs.length > 0 && sections.length > 0) {
-
     tabs.forEach(tab => {
-
         tab.addEventListener("click", () => {
-
-            // Reset tabs
+            // Reset all tabs to inactive state
             tabs.forEach(t => {
-                t.classList.remove("text-blueink", "border-blueink");
+                const activeClasses = t.dataset.active.split(" ");
+                t.classList.remove(...activeClasses);
                 t.classList.add("text-gray-400", "border-transparent");
             });
 
-            // Activate clicked tab
+            // Apply specific active classes to clicked tab
+            const currentActiveClasses = tab.dataset.active.split(" ");
             tab.classList.remove("text-gray-400", "border-transparent");
-            tab.classList.add("text-blueink", "border-blueink");
+            tab.classList.add(...currentActiveClasses);
 
             // Hide all sections
-            sections.forEach(section => {
-                section.classList.add("hidden");
-            });
+            sections.forEach(section => section.classList.add("hidden"));
 
             // Show selected section
             const activeSection = document.getElementById(tab.dataset.camera);
-
             if (activeSection) {
                 activeSection.classList.remove("hidden");
             }
-
         });
-
     });
-
 }
+
 
 
 // =====================================
@@ -194,6 +189,7 @@ if (contactForm) {
 }
 
 
+
 // =====================================
 // THANK YOU LANGUAGES
 // =====================================
@@ -240,3 +236,302 @@ if (thankYouText) {
     }, 2000);
 
 }
+
+
+
+// =====================================
+// HELLO LANGUAGES
+// =====================================
+
+const helloText = document.getElementById("hello-text");
+
+if (helloText) {
+
+    const helloLanguages = [
+        "bonjour!",      // French
+        "hello!",        // English
+        "kumusta!",      // Filipino
+        "こんにちは!",     // Japanese
+        "안녕하세요!",      // Korean
+        "你好!",          // Chinese (Mandarin)
+        "¡hola!",        // Spanish
+        "ciao!",         // Italian
+        "hallo!",        // German
+        "halo!",         // Indonesian / Malay
+        "olá!",          // Portuguese
+        "नमस्ते!",        // Hindi
+        "مرحباً!",       // Arabic
+        "jambo!",        // Swahili
+        "привет!"        // Russian
+    ];
+
+    let index = 0;
+
+    setInterval(() => {
+
+        // Fade out
+        helloText.classList.add("opacity-0");
+
+        setTimeout(() => {
+
+            index = (index + 1) % helloLanguages.length;
+            helloText.textContent = helloLanguages[index];
+
+            // Fade back in
+            helloText.classList.remove("opacity-0");
+
+        }, 500);
+
+    }, 2000);
+
+}
+
+
+
+// =====================================
+// ARCHIVE GALLERY
+// =====================================
+
+function loadGallery(containerId, folder, images) {
+
+    const gallery = document.getElementById(containerId);
+
+    if (!gallery) return;
+
+    gallery.innerHTML = "";
+
+    const isMobile = window.innerWidth < 768;
+
+    images.forEach((image, index) => {
+
+        let layoutClasses = "";
+
+        if (isMobile) {
+            // MOBILE (2 columns):
+            // The featured 4:3 photo spans 2 columns, taking 1 row.
+            // The small photos stay 1 column each.
+            if (index % 5 === 0) {
+                layoutClasses = "col-span-2 aspect-[4/3]";
+            } else {
+                layoutClasses = "col-span-1 aspect-[4/3]";
+            }
+        } else {
+            // DESKTOP (4 columns):
+            // The big feature spans 2 cols & 2 rows (forming a clean 4:3 block matching 4 small images).
+            // Small images span 1 col & 1 row each.
+            if (index % 6 === 0) {
+                layoutClasses = "md:col-span-2 md:row-span-2 aspect-[4/3]";
+            } else {
+                layoutClasses = "md:col-span-1 md:row-span-1 aspect-[4/3]";
+            }
+        }
+
+        gallery.innerHTML += `
+            <div class="${layoutClasses} overflow-hidden rounded-sm group relative w-full h-full">
+
+                <img
+                    src="images/${folder}/${image}"
+                    data-folder="${folder}"
+                    data-image="${image}"
+                    alt="${folder} Film Photograph"
+                    loading="lazy"
+                    class="gallery-image
+                    w-full h-full object-cover
+                    group-hover:scale-105
+                    transition duration-500
+                    cursor-pointer">
+
+            </div>
+        `;
+    });
+}
+
+
+
+// =====================================
+// KODAK FILES
+// =====================================
+
+const kodakImages = [];
+
+for (let i = 1; i <= 59; i++) {
+    kodakImages.push(`Roll ${i}.png`);
+}
+
+
+
+// =====================================
+// CANON FILES
+// =====================================
+
+const canonImages = [];
+
+for (let i = 1; i <= 59; i++) {
+    canonImages.push(`Roll ${i}.png`);
+}
+
+
+
+// =====================================
+// LOAD GALLERIES
+// =====================================
+
+loadGallery("kodak-gallery", "Kodak", kodakImages);
+loadGallery("canon-gallery", "Canon", canonImages);
+
+
+
+// =====================================
+// RELOAD GALLERY ON RESIZE
+// =====================================
+
+window.addEventListener("resize", () => {
+    loadGallery("kodak-gallery", "Kodak", kodakImages);
+    loadGallery("canon-gallery", "Canon", canonImages);
+});
+
+
+
+// =====================================
+// ENABLE LIGHTBOX
+// =====================================
+
+document.addEventListener("click", (e) => {
+
+    if (!e.target.classList.contains("gallery-image"))
+        return;
+
+    const folder = e.target.dataset.folder;
+    const image = e.target.dataset.image;
+
+    const images =
+        folder === "Kodak"
+            ? kodakImages
+            : canonImages;
+
+    const index = images.indexOf(image);
+
+    openLightbox(folder, images, index);
+
+});
+
+
+
+// =====================================
+// LIGHTBOX
+// =====================================
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightbox-image");
+
+const closeBtn = document.getElementById("lightbox-close");
+const prevBtn = document.getElementById("lightbox-prev");
+const nextBtn = document.getElementById("lightbox-next");
+
+let currentImages = [];
+let currentFolder = "";
+let currentIndex = 0;
+
+function showImage(index) {
+
+    currentIndex = index;
+
+    lightboxImage.classList.add("opacity-0");
+
+    setTimeout(() => {
+
+        lightboxImage.src =
+            `images/${currentFolder}/${currentImages[currentIndex]}`;
+
+        lightboxImage.onload = () => {
+            lightboxImage.classList.remove("opacity-0");
+        };
+
+    }, 120);
+
+}
+
+function openLightbox(folder, images, index) {
+
+    currentFolder = folder;
+    currentImages = images;
+    currentIndex = index;
+
+    document.body.style.overflow = "hidden";
+
+    showImage(index);
+
+    requestAnimationFrame(() => {
+        lightbox.classList.remove("opacity-0", "invisible");
+    });
+
+}
+
+function closeLightbox() {
+
+    lightboxImage.classList.add("opacity-0");
+    lightbox.classList.add("opacity-0");
+
+    setTimeout(() => {
+
+        lightbox.classList.add("invisible");
+        document.body.style.overflow = "";
+
+    }, 300);
+
+}
+
+function nextImage() {
+
+    currentIndex++;
+
+    if (currentIndex >= currentImages.length)
+        currentIndex = 0;
+
+    showImage(currentIndex);
+
+}
+
+function prevImage() {
+
+    currentIndex--;
+
+    if (currentIndex < 0)
+        currentIndex = currentImages.length - 1;
+
+    showImage(currentIndex);
+
+}
+
+nextBtn.addEventListener("click", nextImage);
+
+prevBtn.addEventListener("click", prevImage);
+
+closeBtn.addEventListener("click", closeLightbox);
+
+lightbox.addEventListener("click", (e) => {
+
+    if (e.target === lightbox)
+        closeLightbox();
+
+});
+
+document.addEventListener("keydown", (e) => {
+
+    if (lightbox.classList.contains("hidden"))
+        return;
+
+    if (e.key === "Escape")
+        closeLightbox();
+
+    if (e.key === "ArrowRight")
+        nextImage();
+
+    if (e.key === "ArrowLeft")
+        prevImage();
+
+});
+
+
+
+

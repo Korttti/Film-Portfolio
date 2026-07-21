@@ -28,9 +28,11 @@
                     colors:{
                         paper:"#F8F6F0",
                         ink:"#252525",
-                        blueink:"#3248D3",
                         Sand: "#AA9A67",
-                        kodakRed:"#D62828"
+                        Darkcyan:"#0a9396",
+                        Coral:"#e56b6f",
+                        Gold:"#D3AF37",
+                        Dustyindigo:"#4F5D95"
                     },
                     fontFamily:{
                         serif:["Cormorant Garamond","serif"],
@@ -52,8 +54,7 @@
     <nav class="max-w-7xl mx-auto flex justify-between items-center py-8 px-6 sm:px-8">
 
         <!-- Logo -->
-        <a href="index.html"
-           class="font-serif text-3xl tracking-widest hover:text-Sand transition">
+        <a href="index.html" class="font-serif text-4xl tracking-widest font-extrabold text-Darkcyan hover:text-Sand transition">
 
             KH
 
@@ -90,29 +91,25 @@
     <ul class="flex flex-col font-serif text-lg">
 
         <li>
-            <a href="index.html"
-               class="text-Sand block px-8 py-5 hover:bg-black/5">
+            <a href="index.html" class="text-Sand block px-8 py-5 hover:bg-black/5">
                 Home
             </a>
         </li>
 
         <li>
-            <a href="archive.html"
-               class="block px-8 py-5 hover:bg-black/5">
+            <a href="archive.html" class="block px-8 py-5 hover:bg-black/5">
                 Archive
             </a>
         </li>
 
         <li>
-            <a href="about.html"
-               class="block px-8 py-5 hover:bg-black/5">
+            <a href="about.html" class="block px-8 py-5 hover:bg-black/5">
                 About
             </a>
         </li>
 
         <li>
-            <a href="contact.html"
-               class="block px-8 py-5 hover:bg-black/5">
+            <a href="contact.html" class="block px-8 py-5 hover:bg-black/5">
                 Contact
             </a>
         </li>
@@ -124,11 +121,7 @@
 </header>
 
 <div
-    id="overlay"
-    class="fixed inset-0 bg-black/30 backdrop-blur-sm
-           opacity-0 invisible
-           transition-all duration-300
-           z-40">
+    id="overlay" class="fixed inset-0 bg-black/30 backdrop-blur-sm opacity-0 invisible transition-all duration-300 z-40">
 </div>
 
 
@@ -141,20 +134,20 @@
         <section
         class="min-h-[80vh] flex flex-col justify-center items-center text-center px-6">
 
-            <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-blueink mb-6 md:mb-8">
+            <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-Darkcyan mb-6 md:mb-8">
                 collecting memories, one frame at a time
             </p>
 
-            <h1
-            class="font-serif text-7xl md:text-8xl font-light mb-6">
+            <h1 class="font-serif text-7xl md:text-8xl font-light mb-6 text-black">
                 Film Photography
             </h1>
 
             <p
-            class="max-w-xl text-gray-500 text-lg leading-relaxed">
-                A personal archive of places, people, and quiet moments captured on
-                35mm film. Every photograph here was taken with intention, embracing
-                the imperfections that make analog photography timeless.
+            class="mt-8 max-w-4xl mx-auto mt-8 text-gray-500 leading-8">
+                Some photographs stay with me longer than the day they were taken.
+
+                This archive is where I keep those moments—small places, familiar faces,
+                and ordinary afternoons that felt worth carrying home on a roll of film.
             </p>
 
             <a href="archive.html"
@@ -178,34 +171,35 @@
         <!-- ================= TEXT ================= -->
         <div class="order-1">
 
-            <p class="font-hand text-blueink text-3xl sm:text-4xl mb-4">
-                hello
+            <p id="hello-text" class="font-hand text-3xl sm:text-5xl md:text-5xl text-Sand mb-6 md:mb-5 transition-opacity duration-500">
+                bonjour!
             </p>
 
-            <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-light mb-8">
+            <h2 class="font-serif text-5xl text-black mb-6">
                 I'm Kurt Heinrich
             </h2>
 
-            <p class="text-gray-600 text-sm sm:text-base leading-7 md:leading-8 max-w-lg">
+            <div class="space-y-4 max-w-lg">
+                <p class="text-gray-600 text-sm sm:text-base leading-7 md:leading-8">
+                    I first picked up a camera because I wanted to remember things.
+                </p>
 
-                Film photography taught me to slow down.
+                <p class="text-gray-600 text-sm sm:text-base leading-7 md:leading-8">
+                    Film changed the way I looked at photography. It taught me that not every
+                    moment needs to be rushed, and not every photograph needs to be perfect.
+                </p>
 
-                Instead of taking hundreds of photographs,
-                I learned to appreciate every frame.
-
-                Every roll reminds me that not everything has
-                to be perfect to be meaningful.
-
-                This archive is a collection of places,
-                people, and quiet moments that deserved
-                to be remembered.
-
-            </p>
+                <p class="text-gray-600 text-sm sm:text-base leading-7 md:leading-8">
+                    Most of what you'll find here wasn't planned. They're simply places I
+                    happened to be, people I was glad to spend time with, and quiet moments I
+                    didn't want to forget.
+                </p>
+</div>
 
             <a href="about.html"
                 class="inline-flex items-center mt-8 uppercase tracking-[0.2em] text-sm border-b border-black hover:text-Sand hover:border-Sand transition">
 
-                Read More →
+                More About Me →
 
             </a>
 
@@ -214,10 +208,9 @@
         <!-- ================= IMAGE ================= -->
         <div class="order-2 flex justify-center lg:justify-end">
 
-            <img src="images/about.jpg"
-                alt="Portrait of Kurt Heinrich holding a film camera"
-                class="w-full max-w-sm sm:max-w-md lg:max-w-lg object-cover hover:scale-[1.02] transition duration-500">
-
+            <img src="images/Profile/1.png"
+                alt="Portrait of Kurt Heinrich"
+                class="w-full max-w-m sm:max-w-md lg:max-w-lg object-cover hover:scale-[1.02] transition duration-500">
         </div>
 
     </div>
@@ -236,13 +229,13 @@
 
         <div>
 
-            <p class="font-hand text-blueink text-3xl sm:text-4xl">
-                featured collection
-            </p>
+            <p class="font-hand text-Dustyindigo text-4xl">
+    a few favorites
+</p>
 
-            <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-light">
-                Quiet Summer
-            </h2>
+<h2 class="font-serif text-6xl text-black">
+    Nothing Special, Somehow Everything
+</h2>
 
         </div>
 
@@ -258,26 +251,26 @@
 
     <!-- Gallery -->
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-3 round-lg">
 
         <!-- Large Image -->
-        <div class="md:col-span-2 overflow-hidden">
+        <div class="md:col-span-2">
 
-            <img src="images/featured1.jpg"
-                alt="Street Photography"
-                class="w-full h-[280px] sm:h-[380px] md:h-[500px] object-cover hover:scale-105 duration-500">
+            <img src="images/Kodak/Roll 55.png"
+                alt="M playing a black upright piano"
+                class="w-full h-[280px] sm:h-[380px] md:h-[504px] object-cover transition duration-500 hover:scale-[1.02]">
 
         </div>
 
         <!-- Side Images -->
         <div class="flex flex-col gap-6">
 
-            <img src="images/featured2.jpg"
-                alt="Portrait Photography"
+            <img src="images/Canon/Roll 13.png"
+                alt="A scenic view of Baguio City from a veranda under a clear blue sky"
                 class="w-full h-[180px] sm:h-[220px] md:h-[240px] object-cover hover:scale-105 duration-500">
 
-            <img src="images/featured3.jpg"
-                alt="Coffee Shop"
+            <img src="images/Kodak/Roll 47.png"
+                alt="An art exhibit by Geloy Concepcion"
                 class="w-full h-[180px] sm:h-[220px] md:h-[240px] object-cover hover:scale-105 duration-500">
 
         </div>
@@ -286,18 +279,21 @@
 
     <!-- Description -->
 
-    <div class="mt-10 max-w-2xl">
+    <div class="mt-6 ml-3 max-w-2xl space-y-4 text-gray-500 text-xs sm:text-sm md:text-base leading-6 md:leading-8">
 
-        <p class="text-gray-500 leading-6 text-xs sm:text-sm md:text-base md:leading-8">
+    <p>
+        These photographs have very little in common,
+        except that I couldn't leave them behind.
+    </p>
 
-            A collection of quiet afternoons, warm light, and fleeting moments
-            captured on 35mm film. Each frame embraces the imperfections of
-            analog photography—where every shutter press tells a story worth
-            remembering.
+    <p>
+        One is someone I care about, another is a view
+        that made me stop for a while, and the last is
+        a piece of art that stayed with me long after
+        I saw it. Looking at them together still feels right.
+    </p>
 
-        </p>
-
-    </div>
+</div>
 
 </section>
 
@@ -311,7 +307,7 @@
     <div class="max-w-6xl mx-auto text-center">
 
         <!-- Quote -->
-        <p class="font-serif font-light leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl">
+        <p class="font-serif font-light leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-Gold">
 
             “There’s a certain kind of power in photography.
             It pulls you away from whatever you’re doing.

@@ -28,9 +28,11 @@
                     colors:{
                         paper:"#F8F6F0",
                         ink:"#252525",
-                        blueink:"#3248D3",
                         Sand: "#AA9A67",
-                        kodakRed:"#D62828"
+                        burntOchre: "#B36A2E",
+                        burgundy: "#8A3B4A",
+                        darkCyan: "#0A9396",
+                        dustyIndigo: "#4F5D95",
                     },
                     fontFamily:{
                         serif:["Cormorant Garamond","serif"],
@@ -60,7 +62,7 @@
 
         <!-- Logo -->
         <a href="index.html"
-            class="font-serif text-3xl tracking-widest hover:text-Sand transition">
+            class="font-serif text-4xl tracking-widest font-extrabold text-darkCyan hover:text-Sand transition">
 
             KH
 
@@ -162,7 +164,7 @@
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-20 md:py-28 text-center">
 
 
-<p class="font-hand text-blueink text-4xl mb-4">
+<p class="font-hand text-3xl sm:text-5xl md:text-5xl text-burntOchre mb-6 md:mb-8">
 
 my collection
 
@@ -170,7 +172,7 @@ my collection
 
 
 
-<h1 class="font-serif text-6xl md:text-7xl font-light">
+<h1 class="font-serif text-6xl md:text-7xl text-black">
 
 Film Archive
 
@@ -178,7 +180,7 @@ Film Archive
 
 
 
-<p class="max-w-xl mx-auto mt-8 text-gray-500 leading-8">
+<p class="mt-8 max-w-2xl mx-auto mt-8 text-gray-500 leading-8">
 
 
 A collection of photographs captured through different
@@ -203,29 +205,25 @@ memory that only existed once.
 <!-- ================= CAMERA TABS ================= -->
 
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-20">
-
     <div class="flex justify-center gap-12 font-serif text-2xl">
 
-        <!-- Active by default -->
+        <!-- Kodak active color: darkCyan -->
         <button
-            class="camera-tab text-blueink border-b-2 border-blueink pb-2"
-            data-camera="kodak">
-
+            class="camera-tab text-darkCyan border-b-2 border-darkCyan pb-2"
+            data-camera="kodak"
+            data-active="text-darkCyan border-darkCyan">
             Kodak H35
-
         </button>
 
-        <!-- Inactive -->
+        <!-- Canon active color: burgundy -->
         <button
-            class="camera-tab text-gray-400 hover:text-blueink border-b-2 border-transparent hover:border-blueink transition-all duration-300 pb-2"
-            data-camera="canon">
-
+            class="camera-tab text-gray-400 hover:text-burgundy border-b-2 border-transparent hover:border-burgundy transition-all duration-300 pb-2"
+            data-camera="canon"
+            data-active="text-burgundy border-burgundy">
             Canon EOS 500
-
         </button>
 
     </div>
-
 </section>
 
 
@@ -248,7 +246,7 @@ class="camera-section max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-28">
 <div class="mb-12">
 
 
-<p class="font-hand text-blueink text-3xl">
+<p class="font-hand text-dustyIndigo text-3xl">
 
 camera collection
 
@@ -256,7 +254,7 @@ camera collection
 
 
 
-<h2 class="font-serif text-5xl md:text-6xl font-light">
+<h2 class="font-serif text-darkCyan text-5xl md:text-6xl font-light">
 
 Kodak H35
 
@@ -266,7 +264,7 @@ Kodak H35
 
 <p class="text-gray-500 mt-3">
 
-Half Frame • 35mm Film
+Half Frame • 22mm Film
 
 </p>
 
@@ -281,59 +279,11 @@ Half Frame • 35mm Film
 <!-- MASONRY -->
 
 
-<div class="columns-2 md:columns-3 lg:columns-4 gap-6 space-y-6">
-
-
-<img src="images/kodak/1.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/kodak/2.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/kodak/3.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/kodak/4.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/kodak/5.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/kodak/6.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/kodak/7.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/kodak/8.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-</div>
+<div id="kodak-gallery" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5"></div>
 
 
 
 </section>
-
-
-
-
-
 
 
 
@@ -353,7 +303,7 @@ class="camera-section hidden max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-28">
 <div class="mb-12">
 
 
-<p class="font-hand text-blueink text-3xl">
+<p class="font-hand text-dustyIndigo text-3xl">
 
 camera collection
 
@@ -361,7 +311,7 @@ camera collection
 
 
 
-<h2 class="font-serif text-5xl md:text-6xl font-light">
+<h2 class="font-serif text-burgundy text-5xl md:text-6xl font-light">
 
 Canon EOS 500
 
@@ -371,7 +321,7 @@ Canon EOS 500
 
 <p class="text-gray-500 mt-3">
 
-50mm f/1.8 • Kodak Gold 200
+35mm f/1.8 • Kodak Gold 200
 
 </p>
 
@@ -385,50 +335,7 @@ Canon EOS 500
 
 
 
-<div class="columns-2 md:columns-3 lg:columns-4 gap-6 space-y-6">
-
-
-<img src="images/canon/1.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/canon/2.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/canon/3.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/canon/4.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/canon/5.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/canon/6.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/canon/7.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-<img src="images/canon/8.jpg"
-class="w-full hover:scale-[1.02] transition duration-500">
-
-
-
-</div>
+<div id="canon-gallery" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5"></div>
 
 
 
@@ -489,7 +396,53 @@ class="w-full hover:scale-[1.02] transition duration-500">
 
 </main>
 
+<!-- ================= LIGHTBOX ================= -->
+
+<div
+    id="lightbox"
+    class="fixed inset-0 bg-black/85 z-[999] flex items-center justify-center
+    opacity-0 invisible transition-opacity duration-300">
+
+    <!-- Close -->
+    <button
+        id="lightbox-close"
+        class="absolute top-8 right-8 text-white text-5xl leading-none hover:opacity-70 transition-">
+
+        &times;
+
+    </button>
+
+    <!-- Previous -->
+    <button
+        id="lightbox-prev"
+        class="absolute left-6 md:left-10 text-white text-6xl hover:opacity-70 transition">
+
+        &#10094;
+
+    </button>
+
+    <!-- Image -->
+    <img
+        id="lightbox-image"
+        class="max-w-[92vw] max-h-[90vh] object-contain rounded-sm opacity-0 transition-opacity duration-300">
+
+    <!-- Next -->
+    <button
+        id="lightbox-next"
+        class="absolute right-6 md:right-10 text-white text-5xl hover:opacity-70 transition">
+
+        &#10095;
+
+    </button>
+
+</div>
+
+
+
+
 <script src="js/script.js"></script>
+
+
 
 </body>
 
