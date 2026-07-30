@@ -6,161 +6,97 @@
 
     <!-- SEO -->
     <title>Kurt Heinrich | Film Photography</title>
-    <meta name="description" content="Film Photography Portfolio of Kurt Heinrich">
+    <meta name="description" content="Film photography portfolio of Kurt Heinrich.">
+
+    <!-- Open Graph (fill in your real domain once deployed) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kurt Heinrich | Film Photography">
+    <meta property="og:title" content="Kurt Heinrich | Film Photography">
+    <meta property="og:description" content="Film photography portfolio of Kurt Heinrich.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <!-- Main Serif -->
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <!-- Handwritten Font -->
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors:{
-                        paper:"#F8F6F0",
-                        ink:"#252525",
-                        Sand: "#AA9A67",
-                        Darkcyan:"#0a9396",
-                        Coral:"#e56b6f",
-                        Gold:"#D3AF37",
-                        Dustyindigo:"#4F5D95"
-                    },
-                    fontFamily:{
-                        serif:["Cormorant Garamond","serif"],
-                        hand:["Caveat","cursive"]
-                    }
-                }
-            }
-        }
-    </script>
-    
-
+    <!-- Compiled Tailwind (built via 'npm run build:css') -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body class="bg-paper text-ink">
 
-<!-- ================= HEADER ================= -->
 <header class="relative w-full border-b border-gray-200 bg-paper sticky top-0 z-50">
 
     <nav class="max-w-7xl mx-auto flex justify-between items-center py-8 px-6 sm:px-8">
 
-        <!-- Logo -->
-        <a href="index.html" class="font-serif text-4xl tracking-widest font-extrabold text-Darkcyan hover:text-Sand transition">
-
+        <a href="index.html" class="font-serif text-4xl tracking-widest font-extrabold text-dark-cyan hover:text-sand transition">
             KH
-
         </a>
 
-        <!-- Desktop Navigation -->
         <ul class="hidden lg:flex gap-12 font-serif text-lg">
-
-            <li><a href="index.html" class="text-Sand transition">Home</a></li>
-            <li><a href="archive.html" class="hover:text-Sand transition">Archive</a></li>
-            <li><a href="about.html" class="hover:text-Sand transition">About</a></li>
-            <li><a href="contact.html" class="hover:text-Sand transition">Contact</a></li>
-
+            <li><a href="index.html" class="text-sand transition" aria-current="page">Home</a></li>
+            <li><a href="archive.html" class="hover:text-sand transition">Archive</a></li>
+            <li><a href="about.html" class="hover:text-sand transition">About</a></li>
+            <li><a href="contact.html" class="hover:text-sand transition">Contact</a></li>
         </ul>
 
-        <!-- Hamburger -->
         <button
             id="menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
             class="lg:hidden relative w-8 h-8 flex flex-col justify-center items-center">
-
             <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
             <span class="line w-7 h-0.5 bg-black my-1 transition-all duration-300"></span>
             <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
-
         </button>
 
     </nav>
 
-    <!-- Mobile Menu -->
     <div
-    id="mobile-menu"
-    class="absolute top-full left-0 w-full bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 lg:hidden z-50">
-
-    <ul class="flex flex-col font-serif text-lg">
-
-        <li>
-            <a href="index.html" class="text-Sand block px-8 py-5 hover:bg-black/5">
-                Home
-            </a>
-        </li>
-
-        <li>
-            <a href="archive.html" class="block px-8 py-5 hover:bg-black/5">
-                Archive
-            </a>
-        </li>
-
-        <li>
-            <a href="about.html" class="block px-8 py-5 hover:bg-black/5">
-                About
-            </a>
-        </li>
-
-        <li>
-            <a href="contact.html" class="block px-8 py-5 hover:bg-black/5">
-                Contact
-            </a>
-        </li>
-
-    </ul>
-
-</div>
+        id="mobile-menu"
+        class="absolute top-full left-0 w-full lg:hidden bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 z-50">
+        <ul class="flex flex-col font-serif text-lg">
+        <li><a href="index.html" class="block px-8 py-5 text-sand hover:bg-black/5" aria-current="page">Home</a></li>
+        <li><a href="archive.html" class="block px-8 py-5 hover:bg-black/5">Archive</a></li>
+        <li><a href="about.html" class="block px-8 py-5 hover:bg-black/5">About</a></li>
+        <li><a href="contact.html" class="block px-8 py-5 hover:bg-black/5">Contact</a></li>
+        </ul>
+    </div>
 
 </header>
 
 <div
-    id="overlay" class="fixed inset-0 bg-black/30 backdrop-blur-sm opacity-0 invisible transition-all duration-300 z-40">
+    id="overlay"
+    class="fixed inset-0 bg-black/25 backdrop-blur-sm opacity-0 invisible transition-all duration-300 z-40">
 </div>
 
+<main>
+<!-- ================= HERO ================= -->
+<section class="min-h-[80vh] flex flex-col justify-center items-center text-center px-6">
 
+    <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-dark-cyan mb-6 md:mb-8">
+        collecting memories, one frame at a time
+    </p>
 
+    <h1 class="font-serif text-7xl md:text-8xl font-light mb-6 text-black">
+        Film Photography
+    </h1>
 
+    <p class="mt-8 max-w-4xl mx-auto text-gray-500 leading-8">
+        Some photographs stay with me longer than the day they were taken.
+        This archive is where I keep those moments—small places, familiar faces,
+        and ordinary afternoons that felt worth carrying home on a roll of film.
+    </p>
 
-    <!-- ================= HERO ================= -->
-    <main>
+    <a href="archive.html"
+        class="mt-12 border border-black px-8 py-3 hover:bg-sand hover:text-white duration-300 tracking-widest uppercase text-sm">
+        Explore Archive
+    </a>
 
-        <section
-        class="min-h-[80vh] flex flex-col justify-center items-center text-center px-6">
-
-            <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-Darkcyan mb-6 md:mb-8">
-                collecting memories, one frame at a time
-            </p>
-
-            <h1 class="font-serif text-7xl md:text-8xl font-light mb-6 text-black">
-                Film Photography
-            </h1>
-
-            <p
-            class="mt-8 max-w-4xl mx-auto mt-8 text-gray-500 leading-8">
-                Some photographs stay with me longer than the day they were taken.
-
-                This archive is where I keep those moments—small places, familiar faces,
-                and ordinary afternoons that felt worth carrying home on a roll of film.
-            </p>
-
-            <a href="archive.html"
-            class="mt-12 border border-black px-8 py-3 hover:bg-Sand hover:text-white duration-300 tracking-widest uppercase text-sm">
-
-                Explore Archive
-
-            </a>
-
-        </section>
-
-
-
+</section>
 
 
 <!-- ================= ABOUT PREVIEW ================= -->
@@ -168,10 +104,10 @@
 
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 
-        <!-- ================= TEXT ================= -->
+        <!-- TEXT -->
         <div class="order-1">
 
-            <p id="hello-text" class="font-hand text-3xl sm:text-5xl md:text-5xl text-Sand mb-6 md:mb-5 transition-opacity duration-500">
+            <p id="hello-text" class="font-hand text-3xl sm:text-5xl md:text-5xl text-sand mb-6 md:mb-5 transition-opacity duration-500">
                 bonjour!
             </p>
 
@@ -194,20 +130,17 @@
                     happened to be, people I was glad to spend time with, and quiet moments I
                     didn't want to forget.
                 </p>
-</div>
+            </div>
 
             <a href="about.html"
-                class="inline-flex items-center mt-8 uppercase tracking-[0.2em] text-sm border-b border-black hover:text-Sand hover:border-Sand transition">
-
+                class="inline-flex items-center mt-8 uppercase tracking-[0.2em] text-sm border-b border-black hover:text-sand hover:border-sand transition">
                 More About Me →
-
             </a>
 
         </div>
 
-        <!-- ================= IMAGE ================= -->
+        <!-- IMAGE -->
         <div class="order-2 flex justify-center lg:justify-end">
-
             <img src="images/Profile/1.png"
                 alt="Portrait of Kurt Heinrich"
                 class="w-full max-w-m sm:max-w-md lg:max-w-lg object-cover hover:scale-[1.02] transition duration-500">
@@ -218,166 +151,103 @@
 </section>
 
 
-
-
-
 <!-- ================= FEATURED COLLECTION ================= -->
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-20 md:py-28">
 
-    <!-- Section Heading -->
     <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12">
-
         <div>
-
-            <p class="font-hand text-Dustyindigo text-4xl">
-    a few favorites
-</p>
-
-<h2 class="font-serif text-6xl text-black">
-    Nothing Special, Somehow Everything
-</h2>
-
+            <p class="font-hand text-dusty-indigo text-4xl">
+                a few favorites
+            </p>
+            <h2 class="font-serif text-6xl text-black">
+                Nothing Special, Somehow Everything
+            </h2>
         </div>
 
-        <a href="archive.html"
-            class="uppercase tracking-[0.25em] text-xs sm:text-sm hover:text-Sand transition">
-
+        <a href="archive.html" class="uppercase tracking-[0.25em] text-xs sm:text-sm hover:text-sand transition">
             View All →
-
         </a>
-
     </div>
-
-
-    <!-- Gallery -->
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-3 round-lg">
 
-        <!-- Large Image -->
         <div class="md:col-span-2">
-
             <img src="images/Kodak/Roll 55.png"
-                alt="M playing a black upright piano"
+                alt="Kurt Heinrich's friend M playing a black upright piano"
                 class="w-full h-[280px] sm:h-[380px] md:h-[504px] object-cover transition duration-500 hover:scale-[1.02]">
-
         </div>
 
-        <!-- Side Images -->
         <div class="flex flex-col gap-6">
-
             <img src="images/Canon/Roll 13.png"
                 alt="A scenic view of Baguio City from a veranda under a clear blue sky"
+                loading="lazy"
                 class="w-full h-[180px] sm:h-[220px] md:h-[240px] object-cover hover:scale-105 duration-500">
 
             <img src="images/Kodak/Roll 47.png"
                 alt="An art exhibit by Geloy Concepcion"
+                loading="lazy"
                 class="w-full h-[180px] sm:h-[220px] md:h-[240px] object-cover hover:scale-105 duration-500">
-
         </div>
 
     </div>
 
-    <!-- Description -->
-
     <div class="mt-6 ml-3 max-w-2xl space-y-4 text-gray-500 text-xs sm:text-sm md:text-base leading-6 md:leading-8">
-
-    <p>
-        These photographs have very little in common,
-        except that I couldn't leave them behind.
-    </p>
-
-    <p>
-        One is a melody turned into a memory, another is a view
-        that made me stop for a while, and the last is
-        a piece of art that stayed with me long after
-        I saw it. Looking at them together still feels right.
-    </p>
-
-</div>
+        <p>
+            These photographs have very little in common,
+            except that I couldn't leave them behind.
+        </p>
+        <p>
+            One is a melody turned into a memory, another is a view
+            that made me stop for a while, and the last is
+            a piece of art that stayed with me long after
+            I saw it. Looking at them together still feels right.
+        </p>
+    </div>
 
 </section>
-
-
-
 
 
 <!-- ================= QUOTE SECTION ================= -->
 <section class="py-20 sm:py-28 lg:py-36 px-6 sm:px-8">
-
     <div class="max-w-6xl mx-auto text-center">
 
-        <!-- Quote -->
-        <p class="font-serif font-light leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-Gold">
-
-            “There’s a certain kind of power in photography.
-            It pulls you away from whatever you’re doing.
-            It’s not just about beauty—
-            it’s about the story”
-
+        <p class="font-serif font-light leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-gold">
+            "There's a certain kind of power in photography.
+            It pulls you away from whatever you're doing.
+            It's not just about beauty—
+            it's about the story"
         </p>
 
-        <!-- Author -->
         <p class="mt-8 sm:mt-10 text-gray-500 uppercase tracking-[0.3em] text-xs sm:text-sm">
-
             — Geloy Concepcion —
-
         </p>
 
     </div>
-
 </section>
+</main>
 
-
-
-
-
-<!-- ================= FOOTER ================= -->
 <footer class="border-t border-gray-200 mt-20">
-
     <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-10">
-
-        <!-- Main Footer -->
         <div class="flex flex-col md:flex-row items-center justify-between gap-6">
 
-            <!-- Copyright -->
-            <div class="text-center md:text-left">
+            <p class="font-serif text-sm text-gray-500 text-center md:text-left">
+                © 2026 Kurt Heinrich. All Rights Reserved.
+            </p>
 
-                <p class="font-serif text-sm text-gray-500">
-                    © 2026 Kurt Heinrich. All Rights Reserved.
-                </p>
-
-            </div>
-
-            <!-- Social Links -->
             <div class="flex flex-wrap justify-center gap-6 sm:gap-8">
-
-                <a href="https://www.instagram.com/peter.parkurt/"
-                    target="_blank"
-                    class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
-
+                <a href="https://www.instagram.com/peter.parkurt/" target="_blank" rel="noopener noreferrer" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-sand transition">
                     Instagram
-
                 </a>
-
-                <a href="https://github.com/Korttti"
-                    target="_blank"
-                    class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
-
+                <a href="https://github.com/Korttti" target="_blank" rel="noopener noreferrer" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-sand transition">
                     GitHub
-
                 </a>
-
             </div>
 
         </div>
-
+    </div>
 </footer>
 
-
-
-    </main>
-
-<script src="js/script.js"></script>
+<script type="module" src="js/main.js"></script>
 
 </body>
 </html>

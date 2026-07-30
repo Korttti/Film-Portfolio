@@ -5,143 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO -->
-    <title>Kurt Heinrich | Film Photography</title>
-    <meta name="description" content="Film Photography Portfolio of Kurt Heinrich">
+    <title>Archive | Kurt Heinrich Film Photography</title>
+    <meta name="description" content="Browse the full film photo archive, shot on Kodak H35 and Canon EOS 500.">
+
+    <!-- Open Graph (fill in your real domain once deployed) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kurt Heinrich | Film Photography">
+    <meta property="og:title" content="Archive | Kurt Heinrich Film Photography">
+    <meta property="og:description" content="Browse the full film photo archive, shot on Kodak H35 and Canon EOS 500.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <!-- Main Serif -->
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <!-- Handwritten Font -->
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors:{
-                        paper:"#F8F6F0",
-                        ink:"#252525",
-                        Sand: "#AA9A67",
-                        burntOchre: "#B36A2E",
-                        burgundy: "#8A3B4A",
-                        darkCyan: "#0A9396",
-                        dustyIndigo: "#4F5D95",
-                    },
-                    fontFamily:{
-                        serif:["Cormorant Garamond","serif"],
-                        hand:["Caveat","cursive"]
-                    }
-                }
-            }
-        }
-    </script>
-
-
+    <!-- Compiled Tailwind (built via 'npm run build:css') -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
-
-
 <body class="bg-paper text-ink">
 
-
-
-
-
-<!-- ================= HEADER ================= -->
-
-<header class="relative w-full border-b border-gray-200 bg-paper sticky top-0 z-[60]">
+<header class="relative w-full border-b border-gray-200 bg-paper sticky top-0 z-50">
 
     <nav class="max-w-7xl mx-auto flex justify-between items-center py-8 px-6 sm:px-8">
 
-        <!-- Logo -->
-        <a href="index.html"
-            class="font-serif text-4xl tracking-widest font-extrabold text-darkCyan hover:text-Sand transition">
-
+        <a href="index.html" class="font-serif text-4xl tracking-widest font-extrabold text-dark-cyan hover:text-sand transition">
             KH
-
         </a>
 
-        <!-- Desktop Navigation -->
         <ul class="hidden lg:flex gap-12 font-serif text-lg">
+            <li><a href="index.html" class="hover:text-sand transition">Home</a></li>
+            <li><a href="archive.html" class="text-sand transition" aria-current="page">Archive</a></li>
+            <li><a href="about.html" class="hover:text-sand transition">About</a></li>
+            <li><a href="contact.html" class="hover:text-sand transition">Contact</a></li>
+        </ul>
 
-    <li>
-        <a href="index.html" class="hover:text-Sand transition">
-            Home
-        </a>
-    </li>
-
-    <li>
-        <a href="archive.html" class="text-Sand">
-            Archive
-        </a>
-    </li>
-
-    <li>
-        <a href="about.html" class="hover:text-Sand transition">
-            About
-        </a>
-    </li>
-
-    <li>
-        <a href="contact.html" class="hover:text-Sand transition">
-            Contact
-        </a>
-    </li>
-
-</ul>
-
-        <!-- Hamburger -->
         <button
             id="menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
             class="lg:hidden relative w-8 h-8 flex flex-col justify-center items-center">
-
             <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
             <span class="line w-7 h-0.5 bg-black my-1 transition-all duration-300"></span>
             <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
-
         </button>
 
     </nav>
 
-<!-- Mobile Menu -->
-<div
-    id="mobile-menu"
-    class="absolute top-full left-0 w-full lg:hidden bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 z-[60]">
-
-    <ul class="flex flex-col font-serif text-lg">
-        <li>
-            <a href="index.html" class="block px-8 py-5 hover:bg-black/5">
-                Home
-            </a>
-        </li>
-
-        <li>
-            <a href="archive.html" class="block px-8 py-5 text-Sand hover:bg-black/5">
-                Archive
-            </a>
-        </li>
-
-        <li>
-            <a href="about.html" class="block px-8 py-5 hover:bg-black/5">
-                About
-            </a>
-        </li>
-
-        <li>
-            <a href="contact.html" class="block px-8 py-5 hover:bg-black/5">
-                Contact
-            </a>
-        </li>
-    </ul>
-
-</div>
+    <div
+        id="mobile-menu"
+        class="absolute top-full left-0 w-full lg:hidden bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 z-50">
+        <ul class="flex flex-col font-serif text-lg">
+        <li><a href="index.html" class="block px-8 py-5 hover:bg-black/5">Home</a></li>
+        <li><a href="archive.html" class="block px-8 py-5 text-sand hover:bg-black/5" aria-current="page">Archive</a></li>
+        <li><a href="about.html" class="block px-8 py-5 hover:bg-black/5">About</a></li>
+        <li><a href="contact.html" class="block px-8 py-5 hover:bg-black/5">Contact</a></li>
+        </ul>
+    </div>
 
 </header>
 
@@ -150,76 +72,50 @@
     class="fixed inset-0 bg-black/25 backdrop-blur-sm opacity-0 invisible transition-all duration-300 z-40">
 </div>
 
-
-
 <main>
-
-
-
-
-
 <!-- ================= HERO ================= -->
-
-
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-20 md:py-28 text-center">
 
+    <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-burnt-ochre mb-6 md:mb-8">
+        my collection
+    </p>
 
-<p class="font-hand text-3xl sm:text-5xl md:text-5xl text-burntOchre mb-6 md:mb-8">
+    <h1 class="font-serif text-6xl md:text-7xl text-black">
+        Film Archive
+    </h1>
 
-my collection
-
-</p>
-
-
-
-<h1 class="font-serif text-6xl md:text-7xl text-black">
-
-Film Archive
-
-</h1>
-
-
-
-<p class="mt-8 max-w-2xl mx-auto mt-8 text-gray-500 leading-8">
-
-
-A collection of photographs captured through different
-cameras, films, and moments. Each frame preserves a
-memory that only existed once.
-
-
-</p>
-
-
+    <p class="mt-8 max-w-2xl mx-auto text-gray-500 leading-8">
+        A collection of photographs captured through different
+        cameras, films, and moments. Each frame preserves a
+        memory that only existed once.
+    </p>
 
 </section>
 
 
-
-
-
-
-
-
-
 <!-- ================= CAMERA TABS ================= -->
-
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-20">
-    <div class="flex justify-center gap-12 font-serif text-2xl">
+    <div class="flex justify-center gap-12 font-serif text-2xl" role="tablist" aria-label="Camera">
 
-        <!-- Kodak active color: darkCyan -->
         <button
-            class="camera-tab text-darkCyan border-b-2 border-darkCyan pb-2"
+            id="tab-kodak"
+            class="camera-tab text-dark-cyan border-b-2 border-dark-cyan pb-2"
+            role="tab"
+            aria-selected="true"
+            aria-controls="kodak"
             data-camera="kodak"
-            data-active="text-darkCyan border-darkCyan">
+            data-active="text-dark-cyan border-dark-cyan">
             Kodak H35
         </button>
 
-        <!-- Canon active color: burgundy -->
         <button
-            class="camera-tab text-gray-400 hover:text-burgundy border-b-2 border-transparent hover:border-burgundy transition-all duration-300 pb-2"
+            id="tab-canon"
+            class="camera-tab text-gray-400 hover:text-burgundy-rose border-b-2 border-transparent hover:border-burgundy-rose transition-all duration-300 pb-2"
+            role="tab"
+            aria-selected="false"
+            aria-controls="canon"
             data-camera="canon"
-            data-active="text-burgundy border-burgundy">
+            data-active="text-burgundy-rose border-burgundy-rose">
             Canon EOS 500
         </button>
 
@@ -227,223 +123,94 @@ memory that only existed once.
 </section>
 
 
-
-
-
-
-
-
-
 <!-- ================= KODAK COLLECTION ================= -->
+<section id="kodak" class="camera-section max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-28" role="tabpanel" aria-labelledby="tab-kodak">
 
+    <div class="mb-12">
+        <p class="font-hand text-dusty-indigo text-3xl">
+            camera collection
+        </p>
+        <h2 class="font-serif text-dark-cyan text-5xl md:text-6xl font-light">
+            Kodak H35
+        </h2>
+        <p class="text-gray-500 mt-3">
+            Half Frame • 22mm Film
+        </p>
+    </div>
 
-<section
-id="kodak"
-class="camera-section max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-28">
-
-
-
-<div class="mb-12">
-
-
-<p class="font-hand text-dustyIndigo text-3xl">
-
-camera collection
-
-</p>
-
-
-
-<h2 class="font-serif text-darkCyan text-5xl md:text-6xl font-light">
-
-Kodak H35
-
-</h2>
-
-
-
-<p class="text-gray-500 mt-3">
-
-Half Frame • 22mm Film
-
-</p>
-
-
-
-</div>
-
-
-
-
-
-<!-- MASONRY -->
-
-
-<div id="kodak-gallery" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5"></div>
-
-
+    <div id="kodak-gallery" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5"></div>
 
 </section>
-
-
-
-
-
 
 
 <!-- ================= CANON COLLECTION ================= -->
+<section id="canon" class="camera-section hidden max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-28" role="tabpanel" aria-labelledby="tab-canon">
 
+    <div class="mb-12">
+        <p class="font-hand text-dusty-indigo text-3xl">
+            camera collection
+        </p>
+        <h2 class="font-serif text-burgundy-rose text-5xl md:text-6xl font-light">
+            Canon EOS 500
+        </h2>
+        <p class="text-gray-500 mt-3">
+            35mm f/1.8 • Kodak Gold 200
+        </p>
+    </div>
 
-<section
-id="canon"
-class="camera-section hidden max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-28">
-
-
-
-<div class="mb-12">
-
-
-<p class="font-hand text-dustyIndigo text-3xl">
-
-camera collection
-
-</p>
-
-
-
-<h2 class="font-serif text-burgundy text-5xl md:text-6xl font-light">
-
-Canon EOS 500
-
-</h2>
-
-
-
-<p class="text-gray-500 mt-3">
-
-35mm f/1.8 • Kodak Gold 200
-
-</p>
-
-
-
-</div>
-
-
-
-
-
-
-
-<div id="canon-gallery" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5"></div>
-
-
-
+    <div id="canon-gallery" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5"></div>
 
 </section>
-
-
-
-
-
-
-
-
-
-<!-- ================= FOOTER ================= -->
-<footer class="border-t border-gray-200 mt-20">
-
-    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-10">
-
-        <!-- Main Footer -->
-        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-
-            <!-- Copyright -->
-            <div class="text-center md:text-left">
-
-                <p class="font-serif text-sm text-gray-500">
-                    © 2026 Kurt Heinrich. All Rights Reserved.
-                </p>
-
-            </div>
-
-            <!-- Social Links -->
-            <div class="flex flex-wrap justify-center gap-6 sm:gap-8">
-
-                <a href="https://www.instagram.com/peter.parkurt/"
-                    target="_blank"
-                    class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
-
-                    Instagram
-
-                </a>
-
-
-                <a href="https://github.com/Korttti"
-                    target="_blank"
-                    class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
-
-                    GitHub
-
-                </a>
-
-            </div>
-
-        </div>
-
-</footer>
-
-
 </main>
 
 <!-- ================= LIGHTBOX ================= -->
-
 <div
     id="lightbox"
     class="fixed inset-0 bg-black/85 z-[999] flex items-center justify-center
     opacity-0 invisible transition-opacity duration-300">
 
-    <!-- Close -->
-    <button
-        id="lightbox-close"
-        class="absolute top-8 right-8 text-white text-5xl leading-none hover:opacity-70 transition-">
-
+    <button id="lightbox-close" aria-label="Close image viewer"
+        class="absolute top-8 right-8 text-white text-5xl leading-none hover:opacity-70 transition">
         &times;
-
     </button>
 
-    <!-- Previous -->
-    <button
-        id="lightbox-prev"
+    <button id="lightbox-prev" aria-label="Previous photo"
         class="absolute left-6 md:left-10 text-white text-6xl hover:opacity-70 transition">
-
         &#10094;
-
     </button>
 
-    <!-- Image -->
-    <img
-        id="lightbox-image"
+    <img id="lightbox-image" alt=""
         class="max-w-[92vw] max-h-[90vh] object-contain rounded-sm opacity-0 transition-opacity duration-300">
 
-    <!-- Next -->
-    <button
-        id="lightbox-next"
+    <button id="lightbox-next" aria-label="Next photo"
         class="absolute right-6 md:right-10 text-white text-5xl hover:opacity-70 transition">
-
         &#10095;
-
     </button>
 
 </div>
 
+<footer class="border-t border-gray-200 mt-20">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-10">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6">
 
+            <p class="font-serif text-sm text-gray-500 text-center md:text-left">
+                © 2026 Kurt Heinrich. All Rights Reserved.
+            </p>
 
+            <div class="flex flex-wrap justify-center gap-6 sm:gap-8">
+                <a href="https://www.instagram.com/peter.parkurt/" target="_blank" rel="noopener noreferrer" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-sand transition">
+                    Instagram
+                </a>
+                <a href="https://github.com/Korttti" target="_blank" rel="noopener noreferrer" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-sand transition">
+                    GitHub
+                </a>
+            </div>
 
-<script src="js/script.js"></script>
+        </div>
+    </div>
+</footer>
 
-
+<script type="module" src="js/main.js"></script>
 
 </body>
-
 </html>

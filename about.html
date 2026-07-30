@@ -5,147 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO -->
-    <title>Kurt Heinrich | Film Photography</title>
-    <meta name="description" content="Film Photography Portfolio of Kurt Heinrich">
+    <title>About | Kurt Heinrich Film Photography</title>
+    <meta name="description" content="The story behind the archive — how Kurt Heinrich got into film photography.">
+
+    <!-- Open Graph (fill in your real domain once deployed) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kurt Heinrich | Film Photography">
+    <meta property="og:title" content="About | Kurt Heinrich Film Photography">
+    <meta property="og:description" content="The story behind the archive — how Kurt Heinrich got into film photography.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <!-- Main Serif -->
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-    <!-- Handwritten Font -->
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
 
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors:{
-                        paper:"#F8F6F0",
-                        ink:"#252525",
-                        Sand:"#AA9A67",
-                        Darkcyan:"#0A9396",
-                        Coral:"#E56B6F",
-                        Gold:"#D3AF37",
-                        Dustyindigo:"#4F5D95",
-                        AmberBrown:"#B36A2E",
-                        BurgundyRose:"#8A3B4A",
-                        OliveGreen:"#556B2F",
-                        SoftIndigo:"#7C5CFC",
-                        Terracotta:"#C97C5D",
-                    },
-                    fontFamily:{
-                        serif:["Cormorant Garamond","serif"],
-                        hand:["Caveat","cursive"]
-                    }
-                }
-            }
-        }
-    </script>
-
-
+    <!-- Compiled Tailwind (built via 'npm run build:css') -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
-</head>
-
-
-
-
 <body class="bg-paper text-ink">
 
-<!-- ================= HEADER ================= -->
-
-<header class="relative w-full border-b border-gray-200 bg-paper sticky top-0 z-[60]">
+<header class="relative w-full border-b border-gray-200 bg-paper sticky top-0 z-50">
 
     <nav class="max-w-7xl mx-auto flex justify-between items-center py-8 px-6 sm:px-8">
 
-        <!-- Logo -->
-        <a href="index.html"
-            class="font-serif text-4xl tracking-widest font-extrabold text-Darkcyan hover:text-Sand transition">
-
+        <a href="index.html" class="font-serif text-4xl tracking-widest font-extrabold text-dark-cyan hover:text-sand transition">
             KH
-
         </a>
 
-        <!-- Desktop Navigation -->
         <ul class="hidden lg:flex gap-12 font-serif text-lg">
+            <li><a href="index.html" class="hover:text-sand transition">Home</a></li>
+            <li><a href="archive.html" class="hover:text-sand transition">Archive</a></li>
+            <li><a href="about.html" class="text-sand transition" aria-current="page">About</a></li>
+            <li><a href="contact.html" class="hover:text-sand transition">Contact</a></li>
+        </ul>
 
-    <li>
-        <a href="index.html" class="hover:text-Sand transition">
-            Home
-        </a>
-    </li>
-
-    <li>
-        <a href="archive.html" class="hover:text-Sand transition">
-            Archive
-        </a>
-    </li>
-
-    <li>
-        <a href="about.html" class="text-Sand">
-            About
-        </a>
-    </li>
-
-    <li>
-        <a href="contact.html" class="hover:text-Sand transition">
-            Contact
-        </a>
-    </li>
-
-</ul>
-
-        <!-- Hamburger -->
         <button
             id="menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
             class="lg:hidden relative w-8 h-8 flex flex-col justify-center items-center">
-
             <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
             <span class="line w-7 h-0.5 bg-black my-1 transition-all duration-300"></span>
             <span class="line w-7 h-0.5 bg-black transition-all duration-300"></span>
-
         </button>
 
     </nav>
 
-<!-- Mobile Menu -->
-<div
-    id="mobile-menu"
-    class="absolute top-full left-0 w-full lg:hidden bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 z-[60]">
-
-    <ul class="flex flex-col font-serif text-lg">
-        <li>
-            <a href="index.html" class="block px-8 py-5 hover:bg-black/5">
-                Home
-            </a>
-        </li>
-
-        <li>
-            <a href="archive.html" class="block px-8 py-5 hover:bg-black/5">
-                Archive
-            </a>
-        </li>
-
-        <li>
-            <a href="about.html" class="block px-8 py-5 text-Sand hover:bg-black/5">
-                About
-            </a>
-        </li>
-
-        <li>
-            <a href="contact.html" class="block px-8 py-5 hover:bg-black/5">
-                Contact
-            </a>
-        </li>
-    </ul>
-
-</div>
+    <div
+        id="mobile-menu"
+        class="absolute top-full left-0 w-full lg:hidden bg-paper/90 backdrop-blur-md border-t border-gray-200 shadow-xl opacity-0 invisible -translate-y-4 transition-all duration-300 z-50">
+        <ul class="flex flex-col font-serif text-lg">
+        <li><a href="index.html" class="block px-8 py-5 hover:bg-black/5">Home</a></li>
+        <li><a href="archive.html" class="block px-8 py-5 hover:bg-black/5">Archive</a></li>
+        <li><a href="about.html" class="block px-8 py-5 text-sand hover:bg-black/5" aria-current="page">About</a></li>
+        <li><a href="contact.html" class="block px-8 py-5 hover:bg-black/5">Contact</a></li>
+        </ul>
+    </div>
 
 </header>
 
@@ -154,177 +72,113 @@
     class="fixed inset-0 bg-black/25 backdrop-blur-sm opacity-0 invisible transition-all duration-300 z-40">
 </div>
 
-
-
-
-
+<main>
 <!-- ================= HERO ================= -->
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-20 md:py-28">
-
     <div class="text-center max-w-5xl mx-auto">
-        <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-Coral mb-6 md:mb-5">
+
+        <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-coral mb-6 md:mb-5">
             where it all began
         </p>
-        
+
         <h1 class="font-serif text-black text-5xl sm:text-6xl md:text-7xl mt-4">
             A Little About Me
         </h1>
 
-        <p class="mt-8 max-w-5xl mx-auto mt-8 text-gray-500 leading-8">
-            never expected photography to become such a meaningful part of my life. What started as simple 
-            curiosity became a way of paying attention to the people, places, and quiet moments that often 
+        <p class="mt-8 max-w-5xl mx-auto text-gray-500 leading-8">
+            never expected photography to become such a meaningful part of my life. What started as simple
+            curiosity became a way of paying attention to the people, places, and quiet moments that often
             go unnoticed. Every photograph reflects a small part of that journey
         </p>
     </div>
 </section>
 
 
-
-
-
 <!-- ================= ABOUT CONTENT ================= -->
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-20">
-
     <div class="grid lg:grid-cols-2 gap-16 items-start">
 
-    <!-- LEFT COLUMN -->
         <div class="relative">
-
-            <!-- Handwritten Note -->
-            <p class="font-hand text-Coral text-3xl sm:text-4xl mb-4">
+            <p class="font-hand text-coral text-3xl sm:text-4xl mb-4">
                 bonjour!
             </p>
-
-            <!-- Portrait -->
             <img src="images/Profile/2.jpg" alt="Portrait of Kurt Heinrich" class="w-full max-w-md mx-auto lg:mx-0 shadow-xl">
-
         </div>
 
-<!-- RIGHT COLUMN -->
         <div>
-            <p class="font-hand text-Darkcyan text-3xl sm:text-4xl mb-4">
+            <p class="font-hand text-dark-cyan text-3xl sm:text-4xl mb-4">
                 the story so far
             </p>
-            
+
             <h2 class="font-serif text-5xl font-light mb-6">
                 I'm Kurt Heinrich.
             </h2>
 
             <p class="text-gray-600 leading-9">
-
-                Photography first became part of my life in 2023, though at the time I never imagined it would grow into something more. 
-                I carried a camera simply because I enjoyed capturing places, people, and moments that felt worth remembering. 
+                Photography first became part of my life in 2023, though at the time I never imagined it would grow into something more.
+                I carried a camera simply because I enjoyed capturing places, people, and moments that felt worth remembering.
                 It wasn't until 2025, when I discovered film photography, that I found a slower, more intentional way of creating photographs.
 
-            <br><br>
+                <br><br>
 
-                Since then, every roll has taught me to be patient and present. With only a limited number of frames, I've learned to appreciate 
-                the process as much as the result. The grain, soft imperfections, and little surprises that come with film are what make each photograph 
+                Since then, every roll has taught me to be patient and present. With only a limited number of frames, I've learned to appreciate
+                the process as much as the result. The grain, soft imperfections, and little surprises that come with film are what make each photograph
                 feel honest. For me, photography isn't about chasing perfection—it's about holding on to moments that might otherwise fade with time.
             </p>
-
         </div>
     </div>
 </section>
 
 
-
-
-
 <!-- ================= INFORMATION GRID ================= -->
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-20">
-
     <div class="grid lg:grid-cols-2 gap-16">
 
-        <!-- ================= PERSONAL INFO ================= -->
+        <!-- PERSONAL INFO -->
         <div>
-            <p class="font-hand text-BurgundyRose text-3xl sm:text-4xl mb-4">
+            <p class="font-hand text-burgundy-rose text-3xl sm:text-4xl mb-4">
                 things worth knowing
             </p>
 
             <div class="space-y-5">
                 <div class="flex border-b border-gray-300 pb-3">
-                    <span class="w-36 font-semibold">
-                        Name
-                    </span>
-
-                    <span class="text-gray-600">
-                        Kurt Heinrich
-                    </span>
+                    <span class="w-36 font-semibold">Name</span>
+                    <span class="text-gray-600">Kurt Heinrich</span>
                 </div>
-
                 <div class="flex border-b border-gray-300 pb-3">
-                    <span class="w-36 font-semibold">
-                        Started
-                    </span>
-
-                    <span class="text-gray-600">
-                        2025
-                    </span>
+                    <span class="w-36 font-semibold">Started</span>
+                    <span class="text-gray-600">2025</span>
                 </div>
-
                 <div class="flex border-b border-gray-300 pb-3">
-                    <span class="w-36 font-semibold">
-                        Based In
-                    </span>
-
-                    <span class="text-gray-600">
-                        Quezon City, Philippines
-                    </span>
+                    <span class="w-36 font-semibold">Based In</span>
+                    <span class="text-gray-600">Quezon City, Philippines</span>
                 </div>
-
                 <div class="flex border-b border-gray-300 pb-3">
-                    <span class="w-36 font-semibold">
-                        Style
-                    </span>
-
-                    <span class="text-gray-600">
-                        Portrait • Everyday Life
-                    </span>
+                    <span class="w-36 font-semibold">Style</span>
+                    <span class="text-gray-600">Portrait • Everyday Life</span>
                 </div>
-
                 <div class="flex border-b border-gray-300 pb-3">
-                    <span class="w-36 font-semibold">
-                        Film
-                    </span>
-
-                    <span class="text-gray-600">
-                        35mm Analog Photography
-                    </span>
+                    <span class="w-36 font-semibold">Film</span>
+                    <span class="text-gray-600">35mm Analog Photography</span>
                 </div>
             </div>
         </div>
 
-        <!-- ================= EDUCATION ================= -->
+        <!-- EDUCATION -->
         <div>
-            <p class="font-hand text-Dustyindigo text-3xl sm:text-4xl mb-4">
+            <p class="font-hand text-dusty-indigo text-3xl sm:text-4xl mb-4">
                 the classroom years
             </p>
 
             <div class="space-y-10">
                 <div>
-                    <h3 class="font-serif text-3xl">
-                        World Citi Colleges
-                    </h3>
-
-                    <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">
-                        Senior High School
-                    </p>
-                    
-                    <p class="mt-2 text-gray-600">
-                        Grade 11 – Grade 12
-                    </p>
+                    <h3 class="font-serif text-3xl">World Citi Colleges</h3>
+                    <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">Senior High School</p>
+                    <p class="mt-2 text-gray-600">Grade 11 – Grade 12</p>
                 </div>
-
                 <div>
-                    <h3 class="font-serif text-3xl">
-                        FEU Institute of Technology
-                    </h3>
-
-                    <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">
-                        College
-                    </p>
-
+                    <h3 class="font-serif text-3xl">FEU Institute of Technology</h3>
+                    <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">College</p>
                     <p class="mt-2 text-gray-600">
                         Major in Information Technology
                         <br>
@@ -333,49 +187,36 @@
                 </div>
             </div>
         </div>
-        
+
     </div>
 </section>
-
-
-
 
 
 <!-- ================= CAMERAS ================= -->
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-24">
 
-    <p class="font-hand text-OliveGreen text-3xl sm:text-4xl mb-4">
+    <p class="font-hand text-olive-green text-3xl sm:text-4xl mb-4">
         the cameras I reach for
     </p>
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
 
-        <!-- Kodak H35 -->
         <div class="text-center">
-            <img src="images/Kodak/Kodak.png" alt="Kodak H35" class="w-72 mx-auto mb-8 object-contain">
-
-            <h3 class="font-serif text-3xl">
-                Kodak H35
-            </h3>
-
+            <img src="images/Kodak/Kodak.png" alt="Kodak H35" loading="lazy" class="w-72 mx-auto mb-8 object-contain">
+            <h3 class="font-serif text-3xl">Kodak H35</h3>
             <p class="mt-4 text-gray-600 leading-8">
-                The camera that's almost always with me. It's simple, lightweight, and because every frame is half-frame, 
-                every roll lasts a little longer. It's the camera I reach for during ordinary afternoons, quiet walks, and 
+                The camera that's almost always with me. It's simple, lightweight, and because every frame is half-frame,
+                every roll lasts a little longer. It's the camera I reach for during ordinary afternoons, quiet walks, and
                 spontaneous adventures with friends.
             </p>
         </div>
 
-        <!-- Canon EOS 500 -->
         <div class="text-center">
-            <img src="images/Canon/Canon.png" alt="Canon EOS 500" class="w-72 mx-auto mb-8 object-contain">
-
-            <h3 class="font-serif text-3xl">
-                Canon EOS 500
-            </h3>
-
+            <img src="images/Canon/Canon.png" alt="Canon EOS 500" loading="lazy" class="w-72 mx-auto mb-8 object-contain">
+            <h3 class="font-serif text-3xl">Canon EOS 500</h3>
             <p class="mt-4 text-gray-600 leading-8">
-                Whenever I want more control or I'm photographing something important, this is the camera I bring. It balances 
-                reliability with creativity, giving me the confidence to focus less on the gear and more on the story unfolding 
+                Whenever I want more control or I'm photographing something important, this is the camera I bring. It balances
+                reliability with creativity, giving me the confidence to focus less on the gear and more on the story unfolding
                 in front of me.
             </p>
         </div>
@@ -383,28 +224,18 @@
 </section>
 
 
-
-
-
 <!-- ================= EXPERIENCE ================= -->
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 pb-24">
 
-    <p class="font-hand text-AmberBrown text-3xl sm:text-4xl mb-4">
+    <p class="font-hand text-burnt-ochre text-3xl sm:text-4xl mb-4">
         from digital to film
     </p>
 
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
 
-        <!-- DSLR Photography -->
         <div>
-            <h3 class="font-serif text-3xl">
-                Digital Photography (DSLR)
-            </h3>
-
-            <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">
-                2023 – Present
-            </p>
-
+            <h3 class="font-serif text-3xl">Digital Photography (DSLR)</h3>
+            <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">2023 – Present</p>
             <p class="mt-4 text-gray-600 leading-8">
                 I began my photography journey in 2023 using a DSLR camera.
                 While I don't use it regularly, I bring it out for special events,
@@ -418,16 +249,9 @@
             </p>
         </div>
 
-        <!-- Film Photography -->
         <div>
-            <h3 class="font-serif text-3xl">
-                Film Photography
-            </h3>
-
-            <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">
-                2025 – Present
-            </p>
-
+            <h3 class="font-serif text-3xl">Film Photography</h3>
+            <p class="uppercase tracking-[0.2em] text-sm mt-2 text-gray-500">2025 – Present</p>
             <p class="mt-4 text-gray-600 leading-8">
                 Since 2025, film photography has become my primary creative medium.
                 I enjoy the slower and more intentional process that analog photography
@@ -447,15 +271,11 @@
 </section>
 
 
-
-
-
 <!-- ================= PHOTOGRAPHY PHILOSOPHY ================= -->
 <section class="max-w-4xl mx-auto px-6 sm:px-8 py-24">
-
     <div class="text-center">
 
-        <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-SoftIndigo mb-6 md:mb-5">
+        <p class="font-hand text-3xl sm:text-5xl md:text-5xl text-soft-indigo mb-6 md:mb-5">
             photography philosophy
         </p>
 
@@ -465,74 +285,59 @@
         </h2>
 
         <p class="mt-10 max-w-3xl mx-auto text-gray-600 leading-8">
-            Film reminded me that photographs aren't about perfection—they're about presence. Every roll has 
-            an ending, which makes every frame valuable. That's why I try to photograph moments that feel honest 
-            instead of extraordinary. Years from now, I hope these photographs won't just show what I saw, but also 
+            Film reminded me that photographs aren't about perfection—they're about presence. Every roll has
+            an ending, which makes every frame valuable. That's why I try to photograph moments that feel honest
+            instead of extraordinary. Years from now, I hope these photographs won't just show what I saw, but also
             remind me how those moments felt.
-
         </p>
 
     </div>
-
 </section>
-
-
-
 
 
 <!-- ================= FAVORITE MOMENTS ================= -->
 <section class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-24">
 
     <div class="flex flex-col md:flex-row md:justify-between md:items-end gap-6 mb-12">
-
         <div>
-            <p class="font-hand text-Terracotta text-4xl">
+            <p class="font-hand text-terracotta text-4xl">
                 moments worth keeping
             </p>
-
             <h2 class="font-serif text-5xl font-light mt-2">
                 Through My Lens
             </h2>
         </div>
 
-        <a href="archive.html" class="uppercase tracking-[0.25em] text-sm hover:text-Sand transition">
+        <a href="archive.html" class="uppercase tracking-[0.25em] text-sm hover:text-sand transition">
             See the Rest →
         </a>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-6 gap-5">
-
-    <div class="md:col-span-2 aspect-[4/3] overflow-hidden">
-        <img src="images/Kodak/Roll 5.png"
-            class="w-full h-full object-cover hover:scale-105 duration-500">
+        <div class="md:col-span-2 aspect-[4/3] overflow-hidden">
+            <img src="images/Kodak/Roll 5.png" alt="Film photograph from the Kodak H35" loading="lazy"
+                class="w-full h-full object-cover hover:scale-105 duration-500">
+        </div>
+        <div class="md:col-span-4 aspect-[4/3] overflow-hidden">
+            <img src="images/Canon/Roll 34.png" alt="Film photograph from the Canon EOS 500" loading="lazy"
+                class="w-full h-full object-cover hover:scale-105 duration-500">
+        </div>
+        <div class="md:col-span-4 aspect-[4/3] overflow-hidden">
+            <img src="images/Kodak/Roll 53.png" alt="Film photograph from the Kodak H35" loading="lazy"
+                class="w-full h-full object-cover hover:scale-105 duration-500">
+        </div>
+        <div class="md:col-span-2 aspect-[4/3] overflow-hidden">
+            <img src="images/Canon/Roll 15.png" alt="Film photograph from the Canon EOS 500" loading="lazy"
+                class="w-full h-full object-cover hover:scale-105 duration-500">
+        </div>
     </div>
-
-    <div class="md:col-span-4 aspect-[4/3] overflow-hidden">
-        <img src="images/Canon/Roll 34.png"
-            class="w-full h-full object-cover hover:scale-105 duration-500">
-    </div>
-
-    <div class="md:col-span-4 aspect-[4/3] overflow-hidden">
-        <img src="images/Kodak/Roll 53.png"
-            class="w-full h-full object-cover hover:scale-105 duration-500">
-    </div>
-
-    <div class="md:col-span-2 aspect-[4/3] overflow-hidden">
-        <img src="images/Canon/Roll 15.png"
-            class="w-full h-full object-cover hover:scale-105 duration-500">
-    </div>
-
-</div>
 </section>
-
-
-
 
 
 <!-- ================= CLOSING ================= -->
 <section class="max-w-6xl mx-auto px-6 sm:px-8 py-24 text-center">
 
-    <p id="thank-you-text" class="font-hand text-3xl sm:text-5xl md:text-5xl text-Sand mb-6 md:mb-5 transition-opacity duration-500">
+    <p id="thank-you-text" class="font-hand text-3xl sm:text-5xl md:text-5xl text-sand mb-6 md:mb-5 transition-opacity duration-500">
         merci beaucoup!
     </p>
 
@@ -549,46 +354,35 @@
         in the little moments that surround us every day.
     </p>
 
-    <a href="archive.html" class="inline-block mt-12 border border-black px-8 py-3 uppercase tracking-[0.3em] hover:bg-Sand hover:text-white transition">
+    <a href="archive.html" class="inline-block mt-12 border border-black px-8 py-3 uppercase tracking-[0.3em] hover:bg-sand hover:text-white transition">
         Explore My Archive
     </a>
 
 </section>
+</main>
 
-
-
-
-
-<!-- ================= FOOTER ================= -->
 <footer class="border-t border-gray-200 mt-20">
-
     <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-10">
-
-        <!-- Main Footer -->
         <div class="flex flex-col md:flex-row items-center justify-between gap-6">
 
-            <!-- Copyright -->
-            <div class="text-center md:text-left">
-                <p class="font-serif text-sm text-gray-500">
-                    © 2026 Kurt Heinrich. All Rights Reserved.
-                </p>
-            </div>
+            <p class="font-serif text-sm text-gray-500 text-center md:text-left">
+                © 2026 Kurt Heinrich. All Rights Reserved.
+            </p>
 
-            <!-- Social Links -->
             <div class="flex flex-wrap justify-center gap-6 sm:gap-8">
-                <a href="https://www.instagram.com/peter.parkurt/" target="_blank" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
+                <a href="https://www.instagram.com/peter.parkurt/" target="_blank" rel="noopener noreferrer" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-sand transition">
                     Instagram
                 </a>
-
-                <a href="https://github.com/Korttti" target="_blank" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-Sand transition">
+                <a href="https://github.com/Korttti" target="_blank" rel="noopener noreferrer" class="uppercase tracking-[0.2em] text-xs sm:text-sm hover:text-sand transition">
                     GitHub
                 </a>
             </div>
-        </div>
 
+        </div>
+    </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script type="module" src="js/main.js"></script>
 
 </body>
 </html>
