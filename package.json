@@ -1,0 +1,8 @@
+{
+  "name": "film-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:html": "node build.js"
+  }
+}
