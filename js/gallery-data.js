@@ -3,7 +3,6 @@
 
 export const GALLERY_DATA = {
   "Kodak": [
-    "Kodak.png",
     "Roll 1.png",
     "Roll 2.png",
     "Roll 3.png",
@@ -88,7 +87,6 @@ export const GALLERY_DATA = {
     "Roll 82.png"
   ],
   "Canon": [
-    "Canon.png",
     "Roll 1.png",
     "Roll 2.png",
     "Roll 3.png",
